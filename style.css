@@ -14,7 +14,7 @@ main{flex:1;width:100%;max-width:460px;margin:0 auto;padding:28px 18px 18px;padd
 h1{margin-top:20px;font:700 30px/1.2 Amiri,serif;text-wrap:balance}
 .handle{margin-top:4px;font:400 14px "Libre Caslon Text",Georgia,serif;letter-spacing:.14em;color:var(--honey)}
 .links{list-style:none;display:grid;gap:12px;margin-top:28px}
-.links li{animation:up .6s .25s cubic-bezier(.2,.7,.2,1) both}.links li:nth-child(2){animation-delay:.32s}.links li:nth-child(3){animation-delay:.39s}.links li:nth-child(4){animation-delay:.46s}
+.links li{animation:up .6s .25s cubic-bezier(.2,.7,.2,1) both}.links li:nth-child(2){animation-delay:.32s}.links li:nth-child(3){animation-delay:.39s}.links li:nth-child(4){animation-delay:.46s}.links li:nth-child(5){animation-delay:.53s}
 .lk{display:flex;align-items:center;gap:14px;min-height:68px;padding:10px 14px 10px 16px;border-radius:20px;background:var(--card);border:1px solid var(--line);box-shadow:var(--sh);color:inherit;text-decoration:none;transition:transform .2s,border-color .2s}
 .lk:hover{transform:translateY(-2px);border-color:var(--honey)}
 .lk:active{transform:scale(.985)}
